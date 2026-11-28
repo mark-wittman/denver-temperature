@@ -1,5 +1,5 @@
 const DATA = {
-  "generated_at": "2026-11-27T22:30:28",
+  "generated_at": "2026-11-28T21:32:50",
   "year": 2026,
   "location": {
     "name": "Denver, CO",
@@ -339,7 +339,8 @@ const DATA = {
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-28"
     ],
     "high": [
       57.8,
@@ -672,7 +673,8 @@ const DATA = {
       52.3,
       49.4,
       58.9,
-      60.9
+      62.5,
+      57.7
     ],
     "low": [
       32.8,
@@ -1005,7 +1007,8 @@ const DATA = {
       26.8,
       29.2,
       28.8,
-      41.8
+      41.8,
+      32.7
     ]
   },
   "trailing_avg": {
@@ -40574,9 +40577,9 @@ const DATA = {
     ]
   },
   "summary": {
-    "today_high": 60.9,
-    "today_low": 41.8,
-    "today_date": "2026-11-27",
+    "today_high": 57.7,
+    "today_low": 32.7,
+    "today_date": "2026-11-28",
     "ytd_avg_high": 72.8,
     "ytd_normal_avg_high": 64.9,
     "hottest_day": {
