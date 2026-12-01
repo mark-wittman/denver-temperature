@@ -1,5 +1,5 @@
 const DATA = {
-  "generated_at": "2026-11-29T21:35:46",
+  "generated_at": "2026-12-01T04:24:15",
   "year": 2026,
   "location": {
     "name": "Denver, CO",
@@ -341,7 +341,9 @@ const DATA = {
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
     ],
     "high": [
       57.8,
@@ -676,7 +678,9 @@ const DATA = {
       58.9,
       62.5,
       59.4,
-      48.9
+      48.7,
+      56.1,
+      53.9
     ],
     "low": [
       32.8,
@@ -1011,7 +1015,9 @@ const DATA = {
       28.8,
       41.8,
       33.2,
-      27.1
+      27.1,
+      28.5,
+      29.6
     ]
   },
   "trailing_avg": {
@@ -40514,28 +40520,28 @@ const DATA = {
       "departure_low": 10.1
     },
     "November": {
-      "avg_high": 58.0,
-      "avg_low": 34.4,
+      "avg_high": 57.9,
+      "avg_low": 34.2,
       "normal_high": 51.4,
       "normal_low": 24.8,
       "record_high": 80.6,
       "record_high_year": "2025",
       "record_low": -14.0,
       "record_low_year": "2006",
-      "departure_high": 6.6,
-      "departure_low": 9.6
+      "departure_high": 6.5,
+      "departure_low": 9.4
     },
     "December": {
-      "avg_high": null,
-      "avg_low": null,
+      "avg_high": 53.9,
+      "avg_low": 29.6,
       "normal_high": 41.7,
       "normal_low": 16.1,
       "record_high": 72.9,
       "record_high_year": "2025",
       "record_low": -22.3,
       "record_low_year": "2016",
-      "departure_high": null,
-      "departure_low": null
+      "departure_high": 12.2,
+      "departure_low": 13.5
     }
   },
   "anomalies": {
@@ -40550,7 +40556,8 @@ const DATA = {
       "Aug",
       "Sep",
       "Oct",
-      "Nov"
+      "Nov",
+      "Dec"
     ],
     "high_departure": [
       6.0,
@@ -40563,7 +40570,8 @@ const DATA = {
       6.9,
       5.3,
       8.5,
-      6.6
+      6.5,
+      12.2
     ],
     "low_departure": [
       7.9,
@@ -40576,15 +40584,16 @@ const DATA = {
       4.2,
       7.7,
       10.1,
-      9.6
+      9.4,
+      13.5
     ]
   },
   "summary": {
-    "today_high": 48.9,
-    "today_low": 27.1,
-    "today_date": "2026-11-29",
-    "ytd_avg_high": 72.7,
-    "ytd_normal_avg_high": 64.8,
+    "today_high": 53.9,
+    "today_low": 29.6,
+    "today_date": "2026-12-01",
+    "ytd_avg_high": 72.6,
+    "ytd_normal_avg_high": 64.7,
     "hottest_day": {
       "date": "2026-07-26",
       "temp": 103.6
@@ -40593,7 +40602,7 @@ const DATA = {
       "date": "2026-01-24",
       "temp": -3.0
     },
-    "days_below_freezing": 63,
+    "days_below_freezing": 65,
     "days_above_90": 68
   }
 };
