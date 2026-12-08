@@ -1,5 +1,5 @@
 const DATA = {
-  "generated_at": "2026-12-06T21:39:16",
+  "generated_at": "2026-12-08T03:20:55",
   "year": 2026,
   "location": {
     "name": "Denver, CO",
@@ -348,7 +348,9 @@ const DATA = {
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08"
     ],
     "high": [
       57.8,
@@ -690,7 +692,9 @@ const DATA = {
       44.2,
       42.5,
       37.4,
-      32.6
+      32.6,
+      41.8,
+      39.6
     ],
     "low": [
       32.8,
@@ -1032,7 +1036,9 @@ const DATA = {
       34.4,
       28.4,
       27.8,
-      15.2
+      18.3,
+      14.1,
+      13.7
     ]
   },
   "trailing_avg": {
@@ -40547,16 +40553,16 @@ const DATA = {
       "departure_low": 9.4
     },
     "December": {
-      "avg_high": 44.1,
-      "avg_low": 27.9,
+      "avg_high": 43.2,
+      "avg_low": 24.8,
       "normal_high": 41.7,
       "normal_low": 16.1,
       "record_high": 72.9,
       "record_high_year": "2025",
       "record_low": -22.3,
       "record_low_year": "2016",
-      "departure_high": 2.4,
-      "departure_low": 11.8
+      "departure_high": 1.5,
+      "departure_low": 8.7
     }
   },
   "anomalies": {
@@ -40586,7 +40592,7 @@ const DATA = {
       5.3,
       8.5,
       6.5,
-      2.4
+      1.5
     ],
     "low_departure": [
       7.9,
@@ -40600,15 +40606,15 @@ const DATA = {
       7.7,
       10.1,
       9.4,
-      11.8
+      8.7
     ]
   },
   "summary": {
-    "today_high": 32.6,
-    "today_low": 15.2,
-    "today_date": "2026-12-06",
-    "ytd_avg_high": 72.2,
-    "ytd_normal_avg_high": 64.4,
+    "today_high": 39.6,
+    "today_low": 13.7,
+    "today_date": "2026-12-08",
+    "ytd_avg_high": 72.0,
+    "ytd_normal_avg_high": 64.2,
     "hottest_day": {
       "date": "2026-07-26",
       "temp": 103.6
@@ -40617,7 +40623,7 @@ const DATA = {
       "date": "2026-01-24",
       "temp": -3.0
     },
-    "days_below_freezing": 69,
+    "days_below_freezing": 71,
     "days_above_90": 68
   }
 };
