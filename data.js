@@ -1,5 +1,5 @@
 const DATA = {
-  "generated_at": "2026-12-17T18:48:12",
+  "generated_at": "2026-12-18T18:35:29",
   "year": 2026,
   "location": {
     "name": "Denver, CO",
@@ -359,7 +359,8 @@ const DATA = {
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "high": [
       57.6,
@@ -712,7 +713,8 @@ const DATA = {
       34.7,
       50.1,
       38.0,
-      42.9
+      42.8,
+      43.9
     ],
     "low": [
       32.6,
@@ -1065,7 +1067,8 @@ const DATA = {
       23.7,
       26.3,
       23.8,
-      22.0
+      22.0,
+      25.3
     ]
   },
   "trailing_avg": {
@@ -40637,11 +40640,11 @@ const DATA = {
     ]
   },
   "summary": {
-    "today_high": 42.9,
-    "today_low": 22.0,
-    "today_date": "2026-12-17",
-    "ytd_avg_high": 71.0,
-    "ytd_normal_avg_high": 63.6,
+    "today_high": 43.9,
+    "today_low": 25.3,
+    "today_date": "2026-12-18",
+    "ytd_avg_high": 70.9,
+    "ytd_normal_avg_high": 63.5,
     "hottest_day": {
       "date": "2026-07-26",
       "temp": 103.4
@@ -40650,7 +40653,7 @@ const DATA = {
       "date": "2026-01-24",
       "temp": -3.2
     },
-    "days_below_freezing": 81,
+    "days_below_freezing": 82,
     "days_above_90": 65
   }
 };
