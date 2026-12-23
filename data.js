@@ -1,5 +1,5 @@
 const DATA = {
-  "generated_at": "2026-12-22T20:10:41",
+  "generated_at": "2026-12-23T19:50:16",
   "year": 2026,
   "location": {
     "name": "Denver, CO",
@@ -364,7 +364,8 @@ const DATA = {
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "high": [
       57.6,
@@ -722,7 +723,8 @@ const DATA = {
       57.7,
       58.9,
       62.9,
-      33.6
+      33.6,
+      23.8
     ],
     "low": [
       32.6,
@@ -1080,7 +1082,8 @@ const DATA = {
       30.8,
       31.4,
       31.9,
-      21.5
+      22.4,
+      12.4
     ]
   },
   "trailing_avg": {
@@ -40595,16 +40598,16 @@ const DATA = {
       "departure_low": 9.3
     },
     "December": {
-      "avg_high": 45.2,
-      "avg_low": 25.4,
+      "avg_high": 44.2,
+      "avg_low": 24.9,
       "normal_high": 41.6,
       "normal_low": 16.0,
       "record_high": 72.7,
       "record_high_year": "2025",
       "record_low": -22.3,
       "record_low_year": "2016",
-      "departure_high": 3.6,
-      "departure_low": 9.4
+      "departure_high": 2.6,
+      "departure_low": 8.9
     }
   },
   "anomalies": {
@@ -40634,7 +40637,7 @@ const DATA = {
       5.2,
       8.2,
       6.2,
-      3.6
+      2.6
     ],
     "low_departure": [
       7.7,
@@ -40648,15 +40651,15 @@ const DATA = {
       7.5,
       10.0,
       9.3,
-      9.4
+      8.9
     ]
   },
   "summary": {
-    "today_high": 33.6,
-    "today_low": 21.5,
-    "today_date": "2026-12-22",
-    "ytd_avg_high": 70.7,
-    "ytd_normal_avg_high": 63.3,
+    "today_high": 23.8,
+    "today_low": 12.4,
+    "today_date": "2026-12-23",
+    "ytd_avg_high": 70.6,
+    "ytd_normal_avg_high": 63.2,
     "hottest_day": {
       "date": "2026-07-26",
       "temp": 103.4
@@ -40665,7 +40668,7 @@ const DATA = {
       "date": "2026-01-24",
       "temp": -3.2
     },
-    "days_below_freezing": 86,
+    "days_below_freezing": 87,
     "days_above_90": 65
   }
 };
